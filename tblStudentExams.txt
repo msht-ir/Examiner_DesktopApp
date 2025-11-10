@@ -1,0 +1,66 @@
+tblStudentExams
+ 0se.StudentExamId,
+ 1se.StudentId,
+ 2se.ExamId,
+ 3s.StudentName,
+ 4s.StudentPass,
+ 5se.StartDateTime,
+ 6se.FinishDateTime,
+ 7se.StudentExamTags
+
+tblExams
+ 0e.ExamId,
+ 1e.CourseId,
+ 2e.ExamTitle,
+ 3e.ExamDateTime,
+ 4e.ExamDuration,
+ 5e.ExamNTests,
+ 6e.ExamTags
+
+
+tblExamSheets
+ 0est.ExamId,
+ 1est.StudentId,
+ 2est.TestId,
+ 3est.Opt1Id,
+ 4est.Opt2Id,
+ 5est.Opt3Id,
+ 6est.Opt4Id,
+ 7est.Opt5Id,
+ 8est.ExamSheetTestKey,
+ 9est.ExamSheetTestAns,
+ 10est.ExamSheetTestTags
+
+
+
+tblTests
+ 0TestId,
+ 1CourseId,
+ 2TopicId,
+ 3TestTitle,
+ 4TestType,
+ 5TestLevel,
+ 6TestTags
+
+
+
+tblTestOptions
+ 0to.TestOptionId,
+ 1to.TestId,
+ 2to.TestOptionTitle,
+ 3to.TestOptionTags
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
